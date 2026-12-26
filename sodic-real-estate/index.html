@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="شركة سوديك العالمية العقارية في السالمية: إدارة أملاك الغير، شقق للإيجار، بيع وشراء العقارات، شقق فندقية، وشقق عزاب وعائلية.">
+    <title>شركة سوديك العالمية العقارية - السالمية</title>
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #d69e2e;
+            --text-color: #2d3748;
+            --bg-color: #f7fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            text-align: right;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a365d, #2c5282);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #2d3748;
+            padding: 0.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--secondary-color);
+            color: #1a365d;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .services, .properties, .contact {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            border-right: 4px solid var(--secondary-color);
+            padding-right: 1rem;
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+        }
+
+        .contact-info p {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #1a365d;
+            color: white;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>شركة سوديك العالمية العقارية</h1>
+    <p>بوابتك العقارية الموثوقة - السالمية</p>
+</header>
+
+<nav>
+    <a href="#services">خدماتنا</a>
+    <a href="#properties">العقارات</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<div class="container">
+
+    <section id="services" class="services">
+        <h2>خدماتنا العقارية المتكاملة</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>إدارة أملاك الغير</h3>
+                <p>نقدم خدمات إدارية شاملة للملاك لضمان أعلى عائد استثماري ومتابعة مستمرة.</p>
+            </div>
+            <div class="card">
+                <h3>شقق للإيجار بأسعار تنافسية</h3>
+                <p>مجموعة متنوعة من الشقق المؤثثة وغير المؤثثة للإيجار بأفضل الأسعار في السوق.</p>
+            </div>
+            <div class="card">
+                <h3>بيع وشراء العقارات</h3>
+                <p>نخبة من العقارات المعروضة للبيع والشراء، بما في ذلك العمارات والشقق السكنية والتجارية.</p>
+            </div>
+            <div class="card">
+                <h3>الشقق الفندقية</h3>
+                <p>خيارات إقامة فاخرة بنظام الشقق الفندقية تناسب الزوار والإقامات القصيرة والطويلة.</p>
+            </div>
+            <div class="card">
+                <h3>شقق عزاب وعائلية</h3>
+                <p>توفير خيارات سكنية مخصصة ومريحة تناسب العزاب والعائلات في أرقى مناطق السالمية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="properties">
+        <h2>أحدث العقارات المتاحة</h2>
+        <p>تفضل بالاتصال بنا للاستفسار عن تفاصيل الوحدات المتاحة والمعاينة المباشرة.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>شقة عائلية - السالمية</h3>
+                <p>مساحات واسعة، موقع متميز، إطلالات مميزة وقريب من كافة الخدمات.</p>
+            </div>
+            <div class="card">
+                <h3>شقة عزاب - السالمية</h3>
+                <p>مجهزة بالكامل، أمان وخصوصية، وأسعار تناسب الجميع.</p>
+            </div>
+            <div class="card">
+                <h3>عمارة تجارية / استثمارية للبيع</h3>
+                <p>موقع استراتيجي وفرصة استثمارية واعدة بعوائد ممتازة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>بيانات التواصل</h2>
+        <div class="contact-info">
+            <p><strong>العنوان:</strong> السالمية، شارع سالم المبارك، أمام الجامعة الأمريكية، فندق الكويت بالاس.</p>
+            <p><strong>الهاتف:</strong> <a href="tel:+96594726627">94726627</a></p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © 2026 شركة سوديك العالمية العقارية - السالمية</p>
+</footer>
+
+</body>
+</html>
